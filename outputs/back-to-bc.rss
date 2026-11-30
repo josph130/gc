@@ -5,13 +5,6 @@
 <link>https://www.gocomics.com/back-to-bc</link>
 <description>Gocomics back-to-bc</description>
 <item>
-<title>back-to-bc 30 August 2026</title>
-<link>https://www.gocomics.com/back-to-bc/2026/08/30</link>
-<guid>https://www.gocomics.com/back-to-bc/2026/08/30</guid>
-<pubDate>Sun, 30 Aug 2026 13:00:00 GMT</pubDate>
-<description>back-to-bc 30 August 2026</description>
-</item>
-<item>
 <title>back-to-bc 31 August 2026</title>
 <link>https://www.gocomics.com/back-to-bc/2026/08/31</link>
 <guid>https://www.gocomics.com/back-to-bc/2026/08/31</guid>
@@ -647,6 +640,13 @@
 <guid>https://www.gocomics.com/back-to-bc/2026/11/29</guid>
 <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate>
 <description>back-to-bc 29 November 2026</description>
+</item>
+<item>
+<title>back-to-bc 30 November 2026</title>
+<link>https://www.gocomics.com/back-to-bc/2026/11/30</link>
+<guid>https://www.gocomics.com/back-to-bc/2026/11/30</guid>
+<pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+<description>back-to-bc 30 November 2026</description>
 </item>
 </channel>
 </rss>
