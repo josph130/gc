@@ -5,13 +5,6 @@
 <link>https://www.gocomics.com/wizardofid</link>
 <description>Gocomics wizardofid</description>
 <item>
-<title>wizardofid 31 August 2026</title>
-<link>https://www.gocomics.com/wizardofid/2026/08/31</link>
-<guid>https://www.gocomics.com/wizardofid/2026/08/31</guid>
-<pubDate>Mon, 31 Aug 2026 13:00:00 GMT</pubDate>
-<description>wizardofid 31 August 2026</description>
-</item>
-<item>
 <title>wizardofid 1 September 2026</title>
 <link>https://www.gocomics.com/wizardofid/2026/09/01</link>
 <guid>https://www.gocomics.com/wizardofid/2026/09/01</guid>
@@ -647,6 +640,13 @@
 <guid>https://www.gocomics.com/wizardofid/2026/11/30</guid>
 <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
 <description>wizardofid 30 November 2026</description>
+</item>
+<item>
+<title>wizardofid 1 December 2026</title>
+<link>https://www.gocomics.com/wizardofid/2026/12/01</link>
+<guid>https://www.gocomics.com/wizardofid/2026/12/01</guid>
+<pubDate>Tue, 1 Dec 2026 13:00:00 GMT</pubDate>
+<description>wizardofid 1 December 2026</description>
 </item>
 </channel>
 </rss>
